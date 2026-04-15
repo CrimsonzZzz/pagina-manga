@@ -1,0 +1,124 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial;
+background: #030000;
+overflow-x: hidden;
+}
+
+.navbar {
+background: #111;
+color: white;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 30px;
+}
+
+.nav-links {
+display: flex;
+list-style: none;
+gap: 20px;
+}
+
+.nav-links a {
+color: white;
+text-decoration: none;
+}
+
+.layout {
+display: flex;
+}
+
+.sidebar {
+width: 220px;
+background: #111;
+color: white;
+padding: 20px;
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+
+.sidebar ul {
+list-style: none;
+}
+
+.sidebar a {
+color: white;
+text-decoration: none;
+}
+
+.contenido {
+flex: 1;
+padding: 20px;
+}
+
+.titulo-principal {
+color: white;
+text-align: center;
+margin-bottom: 20px;
+}
+
+.pagina {
+display: none;
+}
+
+.activa {
+display: block;
+}
+
+.contenedor-principal {
+width: 100%;
+overflow: hidden;
+}
+
+.carrusel-animado {
+display: flex;
+gap: 20px;
+width: max-content;
+animation: mover 30s linear infinite;
+}
+
+@keyframes mover {
+0% {
+transform: translateX(0);
+}
+100% {
+transform: translateX(-50%);
+}
+}
+
+.tarjeta {
+background: white;
+width: 280px;
+flex: 0 0 280px;
+border-radius: 10px;
+overflow: hidden;
+}
+
+.tarjeta img {
+width: 100%;
+height: 350px;
+object-fit: cover;
+}
+
+.tarjeta h1 {
+padding: 10px;
+font-size: 18px;
+}
+
+.tarjeta p {
+padding: 10px;
+font-size: 14px;
+}
+
+.seccion-genero {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+}

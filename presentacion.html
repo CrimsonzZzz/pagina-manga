@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mangas</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function mostrar(id){
+document.querySelectorAll('.pagina').forEach(p=>p.classList.remove('activa'));
+document.getElementById(id).classList.add('activa');
+}
+</script>
+</head>
+
+<body>
+
+<nav class="navbar">
+<h2>Mango Manga</h2>
+<ul class="nav-links">
+<li><a href="#" onclick="mostrar('inicio')">Inicio</a></li>
+<li><a href="#" onclick="mostrar('accion')">Acción</a></li>
+<li><a href="#" onclick="mostrar('terror')">Terror</a></li>
+</ul>
+</nav>
+
+<div class="layout">
+
+<aside class="sidebar">
+<h3>Géneros</h3>
+<ul>
+<li><a href="#" onclick="mostrar('accion')">Acción</a></li>
+<li><a href="#" onclick="mostrar('terror')">Terror</a></li>
+<li><a href="#" onclick="mostrar('psicologico')">Psicológico</a></li>
+</ul>
+</aside>
+
+<main class="contenido">
+
+<h1 class="titulo-principal">Recomendación de Mangas</h1>
+
+<div id="inicio" class="pagina activa">
+<div class="contenedor-principal">
+<div class="carrusel-animado">
+
+<article class="tarjeta">
+<div class="contenedor-foto"><img src="pu.jpg"></div>
+<h1>Pumpkin Night</h1>
+<p>"Pumpkin Night" es un manga de terror que sigue la historia de Naoko Kirino, una joven traumatizada que busca venganza contra aquellos que la humillaron.</p>
+</article>
+
+<article class="tarjeta">
+<div class="contenedor-foto"><img src="ch.jpg"></div>
+<h1>Children</h1>
+<p>Igarashi Tohru descubre que un centro de cuidado infantil remoto esconde secretos oscuros y un lado siniestro tras su apariencia inocente.</p>
+</article>
+
+<article class="tarjeta">
+<div class="contenedor-foto"><img src="gl.jpg"></div>
+<h1>Gleipnir</h1>
+<p>Shuichi Kagaya se transforma en un peluche gigante con habilidades sobrenaturales para enfrentar monstruos junto a Claire Aoki.</p>
+</article>
+
+<article class="tarjeta">
+<div class="contenedor-foto"><img src="sou.jpg"></div>
+<h1>Soul Eater</h1>
+<p>Estudiantes de la escuela Shibusen deben recolectar almas para convertirse en armas utilizadas por los shinigami.</p>
+</article>
+
+<article class="tarjeta">
+<div class="contenedor-foto"><img src="tok.jpg"></div>
+<h1>Tokyo Ghoul</h1>
+<p>Ken Kaneki lucha por mantener su humanidad tras convertirse en medio ghoul en un mundo donde estos seres se alimentan de humanos.</p>
+</article>
+
+<article class="tarjeta">
+<div class="contenedor-foto"><img src="ju.jpg"></div>
+<h1>Juujika No Rokunin</h1>
+<p>Shun Uruma busca venganza contra los cinco compañeros que destruyeron su vida y su familia mediante un acoso brutal.</p>
+</article>
+
+<!-- duplicados -->
+<article class="tarjeta">
+<div class="contenedor-foto"><img src="pu.jpg"></div>
+<h1>Pumpkin Night</h1>
+<p>"Pumpkin Night" es un manga de terror que sigue la historia de Naoko Kirino.</p>
+</article>
+
+<article class="tarjeta">
+<div class="contenedor-foto"><img src="ch.jpg"></div>
+<h1>Children</h1>
+<p>Igarashi Tohru descubre un secreto oscuro en el centro infantil.</p>
+</article>
+
+<article class="tarjeta">
+<div class="contenedor-foto"><img src="gl.jpg"></div>
+<h1>Gleipnir</h1>
+<p>Un chico con poderes se transforma en una criatura extraña.</p>
+</article>
+
+<article class="tarjeta">
+<div class="contenedor-foto"><img src="sou.jpg"></div>
+<h1>Soul Eater</h1>
+<p>Estudiantes recolectan almas para volverse más fuertes.</p>
+</article>
+
+<article class="tarjeta">
+<div class="contenedor-foto"><img src="tok.jpg"></div>
+<h1>Tokyo Ghoul</h1>
+<p>Un humano convertido en ghoul lucha por sobrevivir.</p>
+</article>
+
+<article class="tarjeta">
+<div class="contenedor-foto"><img src="ju.jpg"></div>
+<h1>Juujika No Rokunin</h1>
+<p>Historia de venganza brutal contra abusadores.</p>
+</article>
+
+</div>
+</div>
+</div>
+
+<div id="accion" class="pagina">
+<div class="seccion-genero">
+
+<article class="tarjeta">
+<img src="gl.jpg">
+<h1>Gleipnir</h1>
+<p>Shuichi Kagaya se transforma en un peluche gigante con habilidades sobrenaturales.</p>
+</article>
+
+<article class="tarjeta">
+<img src="sou.jpg">
+<h1>Soul Eater</h1>
+<p>Estudiantes recolectan almas para convertirse en armas.</p>
+</article>
+
+</div>
+</div>
+
+<div id="terror" class="pagina">
+<div class="seccion-genero">
+
+<article class="tarjeta">
+<img src="pu.jpg">
+<h1>Pumpkin Night</h1>
+<p>Manga de terror con una protagonista vengativa.</p>
+</article>
+
+<article class="tarjeta">
+<img src="ch.jpg">
+<h1>Children</h1>
+<p>Centro infantil con secretos oscuros.</p>
+</article>
+
+<article class="tarjeta">
+<img src="tok.jpg">
+<h1>Tokyo Ghoul</h1>
+<p>Un mundo donde los ghouls cazan humanos.</p>
+</article>
+
+</div>
+</div>
+
+<div id="psicologico" class="pagina">
+<div class="seccion-genero">
+
+<article class="tarjeta">
+<img src="ch.jpg">
+<h1>Children</h1>
+<p>Historia psicológica con ambiente perturbador.</p>
+</article>
+
+<article class="tarjeta">
+<img src="ju.jpg">
+<h1>Juujika No Rokunin</h1>
+<p>Shun Uruma busca venganza contra los cinco compañeros que destruyeron su vida y su familia mediante un acoso brutal.</p>
+</article>
+
+</div>
+</div>
+
+</main>
+</div>
+
+</body>
+</html>
